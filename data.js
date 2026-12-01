@@ -2060,7 +2060,7 @@ const flashcardData = [
     front: "Describe the J-curve effect in alternative investments.",
     options: [' ', ' ', ' '],
     correctAnswer: 'The J-curve effect in alternative investments describes the initial negative return in the capital commitment phase followed by an acceleration of returns through the capital deployment phase. Returns often level off as capital is distributed to investors, investments are sold, and the fund is closed.', // Index of correct option
-    back: "", // Index of correct option
+    back: "The J-curve effect in alternative investments describes the initial negative return in the capital commitment phase followed by an acceleration of returns through the capital deployment phase. Returns often level off as capital is distributed to investors, investments are sold, and the fund is closed.", // Index of correct option
     correctAnswers: 0,
     incorrectAnswers: 0
   },
@@ -2086,7 +2086,7 @@ const flashcardData = [
     front: "AWJ Capital is a hedge fund with $100 million of initial investment capital. It charges a 2% management fee based on year-end AUM and a 20% incentive fee. In its first year, AWJ Capital has a 30% return. Assume management fees are calculated using end-of-period valuation. 1. What are the fees earned by AWJ if the incentive and management fees are calculated independently? What is an investor’s effective return given this fee structure?",
     options: [' ', ' ', ' '],
     correctAnswer: '$130 million × 2% = $2.6 million management fee. ($130 million − $100 million) × 20% = $6 million incentive fee. Total fees to AWJ Capital = $8.6 million.', // Index of correct option
-    back: "", // Index of correct option
+    back: "$130 million × 2% = $2.6 million management fee. ($130 million − $100 million) × 20% = $6 million incentive fee. Total fees to AWJ Capital = $8.6 million. Investor return = ($130 million − $100 million − $8.6 million)/$100 million = 21.4%.", // Index of correct option
     correctAnswers: 0,
     incorrectAnswers: 0
   },
@@ -2099,7 +2099,7 @@ const flashcardData = [
     front: "^AWJ Capital is a hedge fund with $100 million of initial investment capital. It charges a 2% management fee based on year-end AUM and a 20% incentive fee. In its first year, AWJ Capital has a 30% return. Assume management fees are calculated using end-of-period valuation. 2. What are the fees earned by AWJ assuming that the incentive fee is calculated from the return net of the management fee? What is an investor’s net return given this fee structure?",
     options: [' ', ' ', ' '],
     correctAnswer: '$130 million × 2% = $2.6 million management fee.($130 million − $100 million − $2.6 million) × 20% = $5.48 million incentive fee.Total fees to AWJ Capital = $8.08 million.Investor return = ($130 million − $100 million − $8.08 million)/$100 million = 21.92%.', // Index of correct option
-    back: "", // Index of correct option
+    back: "$130 million × 2% = $2.6 million management fee.($130 million − $100 million − $2.6 million) × 20% = $5.48 million incentive fee.Total fees to AWJ Capital = $8.08 million.Investor return = ($130 million − $100 million − $8.08 million)/$100 million = 21.92%.", // Index of correct option
     correctAnswers: 0,
     incorrectAnswers: 0
   },
@@ -2112,7 +2112,7 @@ const flashcardData = [
     front: "^AWJ Capital is a hedge fund with $100 million of initial investment capital. It charges a 2% management fee based on year-end AUM and a 20% incentive fee. In its first year, AWJ Capital has a 30% return. Assume management fees are calculated using end-of-period valuation.3. If the fee structure specifies a hurdle rate of 5% and the incentive fee is based on returns in excess of the hurdle rate, what are the fees earned by AWJ assuming the performance fee is calculated net of the management fee? What is an investor’s net return given this fee structure?",
     options: [' ', ' ', ' '],
     correctAnswer: '$130 million × 2% = $2.6 million management fee. ($130 million − $100 million − $5 million − $2.6 million) × 20% = $4.48 million incentive fee. Total fees to AWJ Capital = $7.08 million.  Investor return = ($130 million − $100 million − $7.08 million)/$100 million = 22.92%.', // Index of correct option
-    back: "", // Index of correct option
+    back: "$130 million × 2% = $2.6 million management fee. ($130 million − $100 million − $5 million − $2.6 million) × 20% = $4.48 million incentive fee. Total fees to AWJ Capital = $7.08 million.  Investor return = ($130 million − $100 million − $7.08 million)/$100 million = 22.92%.", // Index of correct option
     correctAnswers: 0,
     incorrectAnswers: 0
   },
@@ -2125,7 +2125,7 @@ const flashcardData = [
     front: "^AWJ Capital is a hedge fund with 100 million of initial investment capital. It charges a 2 percent management fee based on year-end AUM and a 20% incentive fee. In its first year, AWJ Capital has a 30% return. Assume management fees are calculated using end-of-period valuation. 4. In the second year, the fund value declines to $110 million. The fee structure is as specified for Question 1 but also includes the use of a high-water mark (computed net of fees). What are the fees earned by AWJ in the second year? What is an investor’s net return for the second year given this fee structure?",
     options: [' ', ' ', ' '],
     correctAnswer: '$110 million × 2% = $2.2 million management fee. No incentive fee because the fund has declined in value. Total fees to AWJ Capital = $2.2 million. Investor return = ($110 million − $2.2 million − $121.4 million)/$121.4 million = –11.20%.  The beginning capital position in the second year for the investors is $130 million − $8.6 million = $121.4 million. The ending capital position at the end of the second year is $110 million − $2.2 million = $107.8 million.', // Index of correct option
-    back: "", // Index of correct option
+    back: "$110 million × 2% = $2.2 million management fee. No incentive fee because the fund has declined in value. Total fees to AWJ Capital = $2.2 million. Investor return = ($110 million − $2.2 million − $121.4 million)/$121.4 million = –11.20%.  The beginning capital position in the second year for the investors is $130 million − $8.6 million = $121.4 million. The ending capital position at the end of the second year is $110 million − $2.2 million = $107.8 million.", // Index of correct option
     correctAnswers: 0,
     incorrectAnswers: 0
   },
@@ -2138,7 +2138,7 @@ const flashcardData = [
     front: "AWJ Capital is a hedge fund with $100 million of initial investment capital. It charges a 2% management fee based on year-end AUM and a 20% incentive fee. In its first year, AWJ Capital has a 30% return. Assume management fees are calculated using end-of-period valuation.5. In the third year, the fund value increases to $128 million. The fee structure is as specified in Questions 1 and 4. What are the fees earned by AWJ in the third year? What is an investor’s net return for the third year given this fee structure?",
     options: [' ', ' ', ' '],
     correctAnswer: '$128 million × 2% = $2.56 million management fee. ($128 million − $121.4 million) × 20% = $1.32 million incentive fee. The $121.4 million represents the high-water mark established at the end of Year 1. Total fees to AWJ Capital = $3.88 million. Investor return = ($128 million − $3.88 million − $107.8 million)/$107.8 million = 15.14%. The ending capital position at the end of Year 3 is $124.12 million. This amount is the new high-water mark.', // Index of correct option
-    back: "", // Index of correct option
+    back: "$128 million × 2% = $2.56 million management fee. ($128 million − $121.4 million) × 20% = $1.32 million incentive fee. The $121.4 million represents the high-water mark established at the end of Year 1. Total fees to AWJ Capital = $3.88 million. Investor return = ($128 million − $3.88 million − $107.8 million)/$107.8 million = 15.14%. The ending capital position at the end of Year 3 is $124.12 million. This amount is the new high-water mark.", // Index of correct option
     correctAnswers: 0,
     incorrectAnswers: 0
   },
@@ -2385,7 +2385,7 @@ const flashcardData = [
     type: 'flashcard', // flashcard or multiple-choice
     front: "Describe the relationship between the spot and forward price for an underlying asset if the risk-free rate is negative.",
     options: [' ', ' ', ' '],
-    correctAnswer: '', // Index of correct option
+    correctAnswer: 'The relationship between the spot and forward rate for an asset with no additional costs or benefits of ownership other than the opportunity cost (risk-free rate) is equal to F0(T) = S0(1 + r)T. In a case where r < 0, (1 + r)T < 1 and therefore the forward price, F0(T), is below the spot price, S0, if the risk-free rate is negative.', // Index of correct option
     back: "The relationship between the spot and forward rate for an asset with no additional costs or benefits of ownership other than the opportunity cost (risk-free rate) is equal to F0(T) = S0(1 + r)T. In a case where r < 0, (1 + r)T < 1 and therefore the forward price, F0(T), is below the spot price, S0, if the risk-free rate is negative.", // Index of correct option
     correctAnswers: 0,
     incorrectAnswers: 0
@@ -2398,7 +2398,7 @@ const flashcardData = [
     type: 'flashcard', // flashcard or multiple-choice
     front: "Calculate the arbitrage profit if a spot asset with no additional costs or benefits trades at a spot price of 100, the three-month forward price for the underlying asset is 102, and the risk-free rate is 5%.",
     options: [' ', ' ', ' '],
-    correctAnswer: '', // Index of correct option
+    correctAnswer: 'The forward price, F0(T) = S0(1 + r)T, at which no-arbitrage opportunities would exist is 101.23 (= 100(1.05)0.25). With an observed forward price of 102, the arbitrage opportunity would be to sell the forward contract and buy the underlying, borrowing at the risk-free rate to fund the purchase. The arbitrage profit is the difference between the observed forward price and the no-arbitrage forward price of 0.77 (= 102 – 101.23).', // Index of correct option
     back: "The forward price, F0(T) = S0(1 + r)T, at which no-arbitrage opportunities would exist is 101.23 (= 100(1.05)0.25). With an observed forward price of 102, the arbitrage opportunity would be to sell the forward contract and buy the underlying, borrowing at the risk-free rate to fund the purchase. The arbitrage profit is the difference between the observed forward price and the no-arbitrage forward price of 0.77 (= 102 – 101.23).", // Index of correct option
     correctAnswers: 0,
     incorrectAnswers: 0
@@ -2411,7 +2411,7 @@ const flashcardData = [
     type: 'flashcard', // flashcard or multiple-choice
     front: "Formulate a replication strategy for a three-month short forward commitment for 1,000 shares of a non-dividend-paying stock.",
     options: [' ', ' ', ' '],
-    correctAnswer: '', // Index of correct option
+    correctAnswer: 'The replication strategy for a three-month short forward commitment on a non-dividend-paying stock involves the short sale of 1,000 shares of stock at t = 0 and investment of proceeds at the risk-free rate, r. At time t = T, the short sale is covered at ST, and under the no-arbitrage condition of F0(T) = S0(1 + r)T, the return is equal to F0(T) – ST for both the short forward and the replication strategy.', // Index of correct option
     back: "The replication strategy for a three-month short forward commitment on a non-dividend-paying stock involves the short sale of 1,000 shares of stock at t = 0 and investment of proceeds at the risk-free rate, r. At time t = T, the short sale is covered at ST, and under the no-arbitrage condition of F0(T) = S0(1 + r)T, the return is equal to F0(T) – ST for both the short forward and the replication strategy.", // Index of correct option
     correctAnswers: 0,
     incorrectAnswers: 0
@@ -2424,7 +2424,7 @@ const flashcardData = [
     type: 'flashcard', // flashcard or multiple-choice
     front: "Determine the correct answers to fill in the blanks: If the law of one price does not hold, a(n) _________ asset trades at the same time at _________ prices in different places.",
     options: [' ', ' ', ' '],
-    correctAnswer: '', // Index of correct option
+    correctAnswer: 'If the law of one price does not hold, a(n) identical asset trades at the same time at different prices in different places.', // Index of correct option
     back: "If the law of one price does not hold, a(n) identical asset trades at the same time at different prices in different places.", // Index of correct option
     correctAnswers: 0,
     incorrectAnswers: 0
@@ -2568,7 +2568,7 @@ const flashcardData = [
     front: "Identify the three primary return drivers of investing in timberland.",
     options: [' ', ' ', ' '],
     correctAnswer: 'The three primary return drivers of investing in timberland are (1) the biological growth of the timber to be harvested in the future, (2) the price of lumber, and (3) changes in the price of the land.', // Index of correct option
-    back: "", // Index of correct option
+    back: "The three primary return drivers of investing in timberland are (1) the biological growth of the timber to be harvested in the future, (2) the price of lumber, and (3) changes in the price of the land.", // Index of correct option
     correctAnswers: 0,
     incorrectAnswers: 0
   },
@@ -2763,8 +2763,8 @@ const flashcardData = [
     type: 'flashcard', // flashcard or multiple-choice
     front: "Calculate the coupon payment on a 2.5% coupon bond with GBP100,000 par value and a semiannual payment frequency.",
     options: [' ', ' ', ' '],
-    correctAnswer: '"The correct answer is GBP1,250. The annual coupon on a bond is calculated by multiplying the coupon rate and the par value. For this bond, the coupon rate of 2.5% and par value of GBP100,000 results in a GBP2,500 annual coupon. However, since the payment frequency is semiannual (twice a year), each coupon payment is GBP1,250."', // Index of correct option
-    back: "", // Index of correct option
+    correctAnswer: 'The correct answer is GBP1,250. The annual coupon on a bond is calculated by multiplying the coupon rate and the par value. For this bond, the coupon rate of 2.5% and par value of GBP100,000 results in a GBP2,500 annual coupon. However, since the payment frequency is semiannual (twice a year), each coupon payment is GBP1,250.', // Index of correct option
+    back: "The correct answer is GBP1,250. The annual coupon on a bond is calculated by multiplying the coupon rate and the par value. For this bond, the coupon rate of 2.5% and par value of GBP100,000 results in a GBP2,500 annual coupon. However, since the payment frequency is semiannual (twice a year), each coupon payment is GBP1,250.", // Index of correct option
     correctAnswers: 0,
     incorrectAnswers: 0
   },
@@ -2836,6 +2836,409 @@ const flashcardData = [
 
   {
     id:218,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "Which policy alternative is most likely to be effective for growing both the public and private sectors?",
+    options: ['Easy fiscal/easy monetary policy', 'Easy fiscal/tight monetary policy', 'Tight fiscal/tight monetary policy'],
+    correctAnswer: 'Easy fiscal/easy monetary policy', // Index of correct option
+    back: "A is correct. If both fiscal and monetary policies are “easy,” then the joint impact will be highly expansionary, leading to a rise in aggregate demand, low interest rates, and growing private and public sectors.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:219,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "Given an independent central bank, monetary policy actions are more likely than fiscal policy actions to be:",
+    options: ['effective when combating a deflationary economy.', 'implementable quickly.', 'effective when a specific group is targeted.'],
+    correctAnswer: 'implementable quickly.', // Index of correct option
+    back: "A is correct. Monetary actions may face fewer delays to taking action than fiscal policy, especially when the central bank is independent.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:220,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "Which of the following has the greatest impact on aggregate demand according to an IMF study? 1 percent of GDP stimulus in:",
+    options: ['government spending', 'rise in transfer benefits', '"cut in labor income tax across all income levels'],
+    correctAnswer: 'government spending', // Index of correct option
+    back: "A is correct. The study clearly showed that direct spending by the government leads to a larger impact on GDP than changes in taxes or benefits.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:221,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "If fiscal policy is easy and monetary policy tight, then:",
+    options: ['interest rates would tend to fall, reinforcing the fiscal policy stance.', 'the government sector would tend to expand as a proportion of total GDP.', 'the government sector would tend to shrink as a proportion of total GDP.'],
+    correctAnswer: 'the government sector would tend to expand as a proportion of total GDP.', // Index of correct option
+    back: "C is correct. With a tight monetary policy, real interest rates should rise and reduce private sector activity, which could be at least partially offset by an expansion in government activity via the loosening of fiscal policy. The net effect, however, would be an expansion in the size of the public sector relative to the private sector.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:222,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "In a world in which Ricardian equivalence holds, governments would most likely prefer to use monetary rather than fiscal policy because under Ricardian equivalence:",
+    options: ['real interest rates have a more powerful effect on the real economy.', 'the transmission mechanism of monetary policy is better understood.', 'the future impact of fiscal policy changes are fully discounted by economic agents.'],
+    correctAnswer: 'the future impact of fiscal policy changes are fully discounted by economic agents.', // Index of correct option
+    back: "C is correct. If Ricardian equivalence holds, then economic agents anticipate that the consequence of any current tax cut will be future tax rises, which leads them to increase their saving in anticipation of this so that the tax cut has little effect on consumption and investment decisions. Governments would be forced to use monetary policy to affect the real economy on the assumption that money neutrality did not hold in the short term.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:223,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "In theory, setting the policy rate equal to the neutral interest rate should promote:",
+    options: ['greater employment.', 'balanced budgets.', 'stable inflation.'],
+    correctAnswer: 'stable inflation.', // Index of correct option
+    back: "A is correct. The neutral rate of interest is that rate of interest that neither stimulates nor slows down the underlying economy. The neutral rate should be consistent with stable long-run inflation.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:224,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "Which of the following statements best describes a fundamental limitation of monetary policy? Monetary policy is limited because central bankers:",
+    options: ['cannot control the inflation rate perfectly.', 'are appointed by politicians and are therefore never truly independent.', 'cannot control the amount of money that economic agents put in banks, nor the willingness of banks to make loans.'],
+    correctAnswer: 'cannot control the amount of money that economic agents put in banks, nor the willingness of banks to make loans.', // Index of correct option
+    back: "C is correct. Central bankers do not control the decisions of individuals and banks that can influence the money creation process.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:225,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "An increase in a central bank’s policy rate might be expected to reduce inflationary pressures by:",
+    options: ['driving up asset prices leading to an increase in personal sector wealth.', '"reducing the foreign exchange value of the currency.', 'reducing consumer demand.'],
+    correctAnswer: 'reducing consumer demand.', // Index of correct option
+    back: "A is correct. If an increase in the central bank’s policy rate is successfully transmitted through the money markets to other parts of the financial sector, consumer demand might decline as the rate of interest on mortgages and other credit rises. This decline in consumer demand should, all other things being equal and among other affects, lead to a reduction in upward pressure on consumer prices.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:226,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "If an economy’s trend GDP growth rate is 3 percent and its central bank has a 2 percent inflation target, which policy rate is most consistent with an expansionary monetary policy?",
+    options: ['5 percent', '4 percent', '6 percent'],
+    correctAnswer: '4 percent', // Index of correct option
+    back: "A is correct. The neutral rate of interest, which in this example is 5 percent, is considered to be that rate of interest that neither spurs on nor slows down the underlying economy. As such, when policy rates are above the neutral rate, monetary policy is contractionary; when they are below the neutral rate, monetary policy is expansionary. It has two components: the real trend rate of growth of the underlying economy (in this example, 3 percent) and long-run expected inflation (in this example, 2 percent).", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:227,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "A country that maintains a target exchange rate is most likely to have which outcome when its inflation rate rises above the level of the inflation rate in the target country?",
+    options: ['Increase in its foreign currency reserves', 'Increase in the domestic money supply', 'Increase in short-term interest rates'],
+    correctAnswer: 'Increase in short-term interest rates', // Index of correct option
+    back: "A is correct. Interest rates are expected to rise to protect the exchange rate target.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:228,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "Which of the following is least likely to be an impediment to the successful implementation of monetary policy in developing economies?",
+    options: ['Rapid financial innovation', 'Fiscal deficits', 'Absence of a liquid government bond market'],
+    correctAnswer: 'Fiscal deficits', // Index of correct option
+    back: "A is correct. Note that the absence of a liquid government bond market through which a central bank can enact open market operations and/or repo transactions will inhibit the implementation of monetary policy—as would rapid financial innovation because such innovation can change the relationship between money and economic activity. In contrast, fiscal deficits are not normally an impediment to the implementation of monetary policy, although they could be if they were perceived to be unsustainable.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:229,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "With regard to monetary policy, what is the expected benefit of adopting an exchange rate target?",
+    options: ['Freedom to pursue redistributive fiscal policy', 'Freedom to set interest rates according to domestic conditions', 'Ability to “import” the inflation experience of the economy whose currency is being targeted'],
+    correctAnswer: 'Ability to “import” the inflation experience of the economy whose currency is being targeted', // Index of correct option
+    back: "C is correct. Note that interest rates have to be set to achieve this target and are therefore subordinate to the exchange rate target and partially dependent on economic conditions in the foreign economy.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:230,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "When the central bank chooses to target a specific value for its exchange rate:",
+    options: ['it must also target domestic inflation.', 'it must also set targets for broad money growth.', 'conditions in the domestic economy must adapt to accommodate this target.'],
+    correctAnswer: 'conditions in the domestic economy must adapt to accommodate this target.', // Index of correct option
+    back: "C is correct. The adoption of an exchange rate target requires that the central bank set interest rates to achieve this target. If the target comes under pressure, domestic interest rates may have to rise, regardless of domestic conditions. It may have a “target” level of inflation in mind as well as “targets” for broad money growth, but as long as it targets the exchange rate, domestic inflation and broad money trends must simply be allowed to evolve.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:231,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "A central bank that decides the desired levels of interest rates and inflation and the horizon over which the inflation objective is to be achieved is most accurately described as being:",
+    options: ['target independent but not operationally independent.', 'target independent and operationally independent.', 'operationally independent but not target independent.'],
+    correctAnswer: 'target independent and operationally independent.', // Index of correct option
+    back: "A is correct. The central bank described is target independent because it set its own targets (e.g., the target inflation rate) and operationally independent because it decides how to achieve its targets (e.g., the time horizon).", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:232,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "The degree of credibility that a central bank is afforded by economic agents is important because:",
+    options: ['they set targets that can become self-fulfilling prophecies.', 'they are the lender of last resort.', 'they are the monopolistic suppliers of the currency.'],
+    correctAnswer: 'they set targets that can become self-fulfilling prophecies.', // Index of correct option
+    back: "B is correct. If a central bank operates within an inflation-targeting regime and if economic agents believe that it will achieve its target, this expectation will become embedded into wage negotiations, for example, and become a self-fulfilling prophecy. Also, banks need to be confident that the central bank will lend them money when all other sources are closed to them; otherwise, they might curtail their lending drastically, leading to a commensurate reduction in money and economic activity.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:233,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "The reason some inflation-targeting banks may target low inflation and not zero percent inflation is best described by which of the following statements?",
+    options: ['It is very difficult to eliminate all inflation from a modern economy.', 'Targeting zero percent inflation runs a higher risk of a deflationary outcome.', 'Some inflation is viewed as being good for an economy.'],
+    correctAnswer: 'Targeting zero percent inflation runs a higher risk of a deflationary outcome.', // Index of correct option
+    back: "C is correct. Inflation targeting is art, not science. Sometimes inflation will be above target and sometimes below. Were central banks to target zero percent, then inflation would almost certainly be negative on some occasions. If a deflationary mindset then sets in among economic agents, it might be difficult for the central bank to respond to this because they cannot cut interest rates much below zero.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:234,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "Which is the most accurate statement regarding central banks and monetary policy?",
+    options: ['Commercial and interbank interest rates move inversely to official interest rates.', 'Monetary policies work through the economy via four independent channels.', 'Central bank activities are typically intended to maintain price stability.'],
+    correctAnswer: 'Central bank activities are typically intended to maintain price stability.', // Index of correct option
+    back: "A is correct. Central bank activities are typically intended to maintain price stability. B is not correct because the transmission channels of monetary policy are not independent.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:235,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "Monetary policy is least likely to include:",
+    options: ['setting an inflation rate target.', 'enacting a transfer payment program.', 'changing an official interest rate.'],
+    correctAnswer: 'enacting a transfer payment program.', // Index of correct option
+    back: "C is correct. Transfer payment programs represent fiscal, not monetary policy.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+  {
+    id:236,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "Which of the following does a central bank seek to influence directly via the setting of its official interest rate?",
+    options: ['Inflation expectations', 'Domestic inflation', 'Import prices'],
+    correctAnswer: 'Inflation expectations', // Index of correct option
+    back: "C is correct. By setting its official interest rate, a central bank could expect to have a direct influence on inflation expectations—as well as on other market interest rates, asset prices, and the exchange rate (where this is freely floating). If it can influence these factors, it might ultimately hope to influence import prices (via changes in the exchange rate) and also domestically generated inflation (via its impact on domestic or external demand). The problem is that the workings of the transmission mechanism—from the official interest rate to inflation—are complex and can change over time.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+  {
+    id:237,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "Which of the following variables are most likely to be affected by a change in a central bank’s policy rate?",
+    options: ['Both asset prices and expectations about future interest rates', 'Expectations about future interest rates only', 'Asset prices only'],
+    correctAnswer: 'Both asset prices and expectations about future interest rates', // Index of correct option
+    back: "C is correct. The price of equities, for example, might be affected by the expectation of future policy interest rate changes. In other words, a rate change may be taken as a signal of the future stance of monetary policy—contractionary or expansionary.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+  {
+    id:238,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "Which role is a central bank least likely to assume?",
+    options: ['Supplier of the currency', 'Sole supervisor of banks', 'Lender of last resort'],
+    correctAnswer: 'Sole supervisor of banks', // Index of correct option
+    back: "C is correct. The supervision of banks is not a role that all central banks assume. When it is a central bank’s role, responsibility may be shared with one or more entities.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+  {
+    id:239,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "Which of the following best describes the overarching, long-run objective of most central banks?",
+    options: ['Price stability', 'Fast economic growth', 'Current account surplus'],
+    correctAnswer: 'Price stability', // Index of correct option
+    back: "A is correct. Central banks normally have a variety of objectives, but the overriding one is nearly always price stability.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+  {
+    id:240,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "A central bank is normally not the:",
+    options: ['body that sets tax rates on interest on savings.', 'banker to the government and banks.', 'lender of last resort.'],
+    correctAnswer: 'body that sets tax rates on interest on savings.', // Index of correct option
+    back: "C is correct. A central bank is normally the lender of last resort and the banker to the banks and government, but the determination of all tax rates is normally the preserve of the government and is a fiscal policy issue.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+  {
+    id:241,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "True or false: Bond price quotes on such platforms as Bloomberg often represent the price at which the most recent trade for that bond was made.",
+    options: ['True.', 'False.', ' '],
+    correctAnswer: 'False.', // Index of correct option
+    back: "False. Most bonds are infrequently traded, so price quotes on such platforms as Bloomberg are often estimated using matrix pricing methods.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+  {
+    id:242,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "Two non-callable, fixed-coupon bonds have the same maturity date. One trades at a discount; the other trades at a premium. If the yield stays constant until the bonds mature and neither defaults, the two bonds’ prices will, over time:",
+    options: ['diverge.', 'converge.', 'remain unchanged.'],
+    correctAnswer: 'converge.', // Index of correct option
+    back: "A is correct. The prices will converge because of the “pull-to-par” effect. As the maturity date nears, the present values of future cash flows will fall or rise to the par value, provided that the issuer does not default.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+  {
+    id:243,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'flashcard', // flashcard or multiple-choice
+    front: "Describe the maturity effect.",
+    options: [' ', ' ', ' '],
+    correctAnswer: 'Generally, for two bonds that are identical except for their times-to-maturity, the longer-maturity bond will have a larger percentage price change than will the shorter-maturity bond when yields change by the same amount.', // Index of correct option
+    back: "Generally, for two bonds that are identical except for their times-to-maturity, the longer-maturity bond will have a larger percentage price change than will the shorter-maturity bond when yields change by the same amount.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+  {
+    id:244,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'flashcard', // flashcard or multiple-choice
+    front: "Describe the coupon effect.",
+    options: [' ', ' ', ' '],
+    correctAnswer: 'Given two non-callable, fixed-coupon bonds that have different coupons but are otherwise identical, for a change in yield, the lower-coupon bond will have a greater percentage price change than the higher-coupon bond.', // Index of correct option
+    back: "Given two non-callable, fixed-coupon bonds that have different coupons but are otherwise identical, for a change in yield, the lower-coupon bond will have a greater percentage price change than the higher-coupon bond.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+  {
+    id:245,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "Which of the following is not required for a bond investor’s rate of return on a bond investment to equal the bond’s YTM?",
+    options: ['The issuer may default on one, but only one, coupon payment.', 'Coupon payments are reinvested at the same rate as the YTM.', 'The bond is held to maturity.'],
+    correctAnswer: 'The issuer may default on one, but only one, coupon payment.', // Index of correct option
+    back: "B is correct. For a bond investor to earn the YTM, the issuer must make all coupon and principal payments on their scheduled dates. A is incorrect because a bond investor does have to hold the bond to maturity to earn the YTM. C is incorrect because a bond investor does have to reinvest coupons at the same rate as the YTM to earn the YTM.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+  {
+    id:246,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'flashcard', // flashcard or multiple-choice
+    front: "Identify the following statement as true or false: Regulatory uncertainty is a non-trivial risk for investors in cryptocurrencies.",
+    options: [' ', ' ', ' '],
+    correctAnswer: 'True. Regulatory uncertainty is a non-trivial risk for investors in cryptocurrencies because there is considerable risk of fraud and criminal activity among participants, and legal protection over these assets remains uncertain. Regulation of cryptocurrencies is evolving; some countries have adopted them, while some have banned them altogether.', // Index of correct option
+    back: "True. Regulatory uncertainty is a non-trivial risk for investors in cryptocurrencies because there is considerable risk of fraud and criminal activity among participants, and legal protection over these assets remains uncertain. Regulation of cryptocurrencies is evolving; some countries have adopted them, while some have banned them altogether.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+  {
+    id:247,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "More institutional investors are allocating capital to cryptocurrencies because of their:",
+    options: ['low correlation with other traditional asset classes.', 'high expected cash flow.', 'low price volatility.'],
+    correctAnswer: 'low correlation with other traditional asset classes.', // Index of correct option
+    back: "The correct answer is C. The value of Bitcoin and other cryptocurrencies is based solely on asset appreciation, with no underlying cash flows. Historically, their price volatility has been extremely high. As such, cryptocurrencies are often considered a high-risk investment. Nevertheless, more institutional investors allocate their investment into cryptocurrencies because of the low historical correlation with other traditional asset classes, providing potential diversification benefits to a portfolio.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+  {
+    id:248,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'flashcard', // flashcard or multiple-choice
+    front: "Determine the correct answers to fill in the blanks: DeFi is loosely defined as a marketplace for _________________ that allows for financial transactions to take place and to be recorded on the _________________ without a central coordinating mechanism. DeFi seeks to design, combine, and develop various _____________________ as building blocks for sophisticated financial products and services.",
+    options: [' ', ' ', ' '],
+    correctAnswer: 'DeFi is loosely defined as a marketplace for dApps (or decentralized applications) that allow for financial transactions to take place and to be recorded on the blockchain without a central coordinating mechanism. DeFi seeks to design, combine, and develop various open-source financial applications as building blocks for sophisticated financial products and services.', // Index of correct option
+    back: "DeFi is loosely defined as a marketplace for dApps (or decentralized applications) that allow for financial transactions to take place and to be recorded on the blockchain without a central coordinating mechanism. DeFi seeks to design, combine, and develop various open-source financial applications as building blocks for sophisticated financial products and services.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+  {
+    id:249,
     categoryId: 'cfa-level1',
     subcategoryId: '',
     type: '', // flashcard or multiple-choice

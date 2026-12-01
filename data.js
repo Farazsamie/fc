@@ -3241,6 +3241,215 @@ const flashcardData = [
     id:249,
     categoryId: 'cfa-level1',
     subcategoryId: '',
+    type: ' multiple-choice', // flashcard or multiple-choice
+    front: "The ownership and exchange of digital assets on permissionless networks are usually recorded on a:",
+    options: ['centralized ledger maintained by a central intermediary.', 'decentralized ledger maintained by a central intermediary.', 'decentralized ledger without any central intermediary.'],
+    correctAnswer: 'decentralized ledger without any central intermediary.', // Index of correct option
+    back: "The correct answer is C. The ownership and exchange of digital assets on permissionless networks are generally recorded on a distributed (i.e., decentralized) digital ledger using cryptography and enhanced algorithms without the use of any central intermediary.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+  {
+    id:250,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'flashcard', // flashcard or multiple-choice
+    front: "Identify the following statement as true or false: The legal protection regulations on securities and commodities are generally applicable to digital assets.",
+    options: [' ', ' ', ' '],
+    correctAnswer: 'False. Whereas legal and regulatory standards for traditional financial instruments are well developed, legally tested, and proven; widely and uniformly enforceable; and often comparable across different jurisdictions and legal systems, comprehensive rules that are specific to digital assets—their formation, trading, and legal standards—are being developed. Additionally, the various digital exchanges on which digital currencies are traded are typically not as heavily regulated as traditional financial markets. Consequently, certain irregular market behaviors, such as price manipulation and outright fraud, are not always prohibited on a digital exchange.', // Index of correct option
+    back: "False. Whereas legal and regulatory standards for traditional financial instruments are well developed, legally tested, and proven; widely and uniformly enforceable; and often comparable across different jurisdictions and legal systems, comprehensive rules that are specific to digital assets—their formation, trading, and legal standards—are being developed. Additionally, the various digital exchanges on which digital currencies are traded are typically not as heavily regulated as traditional financial markets. Consequently, certain irregular market behaviors, such as price manipulation and outright fraud, are not always prohibited on a digital exchange.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+  {
+    id:251,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "The market value of a digital asset is primarily driven by:",
+    options: ['the future price expectation of speculators.', 'the future earnings generated from the digital assets.', 'the cryptographic algorithm of the blockchain network.'],
+    correctAnswer: 'the future price expectation of speculators.', // Index of correct option
+    back: "The correct answer is A. Unlike financial assets, most digital assets do not have an inherent value based on underlying assets or on the expected cash flow that can be generated. In other words, digital assets do not have a fundamental economic value. Their prices depend solely on the expected asset appreciation due to the perceived scarcity value and the potential ability to transfer value in the future; however, that value reflects market expectations at the time the transaction takes place.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+  {
+    id:252,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "The process where a node on a blockchain network pledges its digital asset to verify a new block’s validity is called:",
+    options: ['proof of stake.', 'proof of work.', 'tokenization.'],
+    correctAnswer: 'proof of stake.', // Index of correct option
+    back: "The correct answer is C. This proof-of-stake protocol requires selected participants on a blockchain network, the validators, to pledge digital assets to vouch for the block’s validity. This stake signals to the network that a validator is available to verify the veracity of a transaction and propose a block. Other validators who stake a digital asset to the network must then attest to the validity of proposed block. Validators benefit from both proposing and attesting to the validity of blocks that have been proposed by other participants in a similar staking process in the form of new digital assets.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+
+  {
+    id:253,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'flashcard', // flashcard or multiple-choice
+    front: "Identify the following statement as true or false: Prices of cryptocurrencies can be volatile because there are finite limits on the total amount of currencies that may be issued.",
+    options: [' ', ' ', ' '],
+    correctAnswer: 'False. Prices of cryptocurrencies have been volatile because there is no consensus on how to value cryptocurrencies. The apparent lack of clear fundamentals underlying these currencies has contributed to their volatility.', // Index of correct option
+    back: "False. Prices of cryptocurrencies have been volatile because there is no consensus on how to value cryptocurrencies. The apparent lack of clear fundamentals underlying these currencies has contributed to their volatility.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+  {
+    id:254,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "Which of the following is not a potential benefit of distributed ledger technology?",
+    options: ['Immutable and secure transaction records', 'Facilitation of smart contracts', 'Energy-efficient way of record keeping'],
+    correctAnswer: 'Energy-efficient way of record keeping', // Index of correct option
+    back: "The correct answer is B. Distributed ledger technology provides greater accuracy, transparency, and security in record keeping; enables faster transfer of ownership; and enables peer-to-peer interactions. A DLT network relies on certain consensus mechanisms in which all nodes that are connected on the network agree on new transactions and ledger updates. Once verified by all the nodes of the network, the transaction ledger is immutable and is kept by each of the nodes. However, the transaction validation process requires material computational power of all the miners on the network, especially in the case of proof-of-work consensus protocol.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+  {
+    id:255,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "Early investors in cryptocurrencies have enjoyed significant price appreciation but many later-stage investors suffered huge losses most likely because:",
+    options: ['cryptocurrencies have increased their appeal to institutional investors.', 'blockchain technology favors early-stage investors.', 'there are substantial price fluctuations in cryptocurrencies.'],
+    correctAnswer: 'there are substantial price fluctuations in cryptocurrencies.', // Index of correct option
+    back: "The correct answer is B. Because cryptocurrencies are a relatively new innovation, their market is subject to rapid price swings, changes, and uncertainty. Their prices have been extremely volatile over the years, and price drawdowns were often much more substantial than for traditional asset classes. As a result, later-stage investors may suffer huge losses depending on their points of entry and exit.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+  {
+    id:256,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "Bitcoin as an alternative investment has historically exhibited:",
+    options: ['high return, high risk, and low correlations with traditional assets.', 'low return, low risk, and high correlations with traditional assets.', 'high return, high risk, and high correlations with traditional assets.'],
+    correctAnswer: 'high return, high risk, and low correlations with traditional assets.', // Index of correct option
+    back: "The correct answer is B. Despite no future cash flow generation, Bitcoin as an alternative investment has been characterized by high return, high volatility, and low correlations with traditional asset classes.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+  {
+    id:257,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "A futures-based cryptocurrency ETF seeks to:",
+    options: ['replicate digital asset investment returns by investing directly in cryptocurrencies.', 'gain exposure to cryptocurrencies through cash and cryptocurrency derivatives.', 'gain exposure to the cryptocurrency theme by investing in public equities related to the digital asset sector.'],
+    correctAnswer: 'gain exposure to cryptocurrencies through cash and cryptocurrency derivatives.', // Index of correct option
+    back: "The correct answer is A. A futures-based cryptocurrency ETF seeks to replicate digital asset investment returns by cash and cryptocurrency derivatives (specifically, futures).", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:258,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "An indirect investment in digital assets can be made through:",
+    options: ['entering into cryptocurrency futures.', 'purchasing Bitcoins on cryptocurrency wallets.', 'participating in the initial coin offering of a new digital token.'],
+    correctAnswer: 'entering into cryptocurrency futures.', // Index of correct option
+    back: "The correct answer is A. Investors interested in an indirect investment in digital assets can trade cryptocurrency futures on established exchanges, such as the Chicago Mercantile Exchange. However, the purchase of Bitcoins and buying new tokens through an initial coin offering are direct forms of investment.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:259,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "A special type of cryptocurrency that is backed by and pegged to a fiat currency is called:",
+    options: ['altcoin.', 'stablecoin.', 'meme coin.'],
+    correctAnswer: 'stablecoin.', // Index of correct option
+    back: "The correct answer is B. A stablecoin is designed to maintain a stable value by pegging its value to another asset and is collateralized by a basket of assets, typically a fiat currency, precious metals, or other cryptocurrencies.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:260,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "Which of the following statements about fixed-income and equity indexes is correct?",
+    options: ['There is more turnover in equity indexes than in fixed-income indexes.', 'Fixed-income indexes often have more constituent securities than equity indexes.', 'Fixed-income index constituents are typically equally weighted, while equity index constituents are typically weighted by issuers’ market capitalization.'],
+    correctAnswer: 'Fixed-income indexes often have more constituent securities than equity indexes.', // Index of correct option
+    back: "Fixed-income indexes often have more constituent securities than equity indexes because issuers tend to have many types of instruments outstanding, and governments issue large amounts of fixed-income securities but not equity securities. The finite maturity of bonds and the higher frequency of new issuance lead to far more turnover in fixed-income indexes than in equity indexes. Fixed-income index constituents are usually weighted by market value of debt outstanding, whereas equity indexes are weighted by issuers’ market capitalizations.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:261,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "The Bloomberg Barclays Global Aggregate Index includes:",
+    options: ['high-yield and unrated issuers.', 'all issuer sizes.', 'issuers in multiple currencies.'],
+    correctAnswer: 'issuers in multiple currencies.', // Index of correct option
+    back: "The Bloomberg Barclays Global Aggregate Index includes fixed-coupon capital market securities from all major issuer types in 28 developed and emerging markets that meet the inclusion criteria. However, the index excludes high-yield and unrated debt instruments and those that do not meet minimum issuance size.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:262,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "A debut issuer seeking to sell its bonds only to a select group of investors will most likely undertake a:",
+    options: ['private placement.', 'shelf registration.', 'public offering.'],
+    correctAnswer: 'private placement.', // Index of correct option
+    back: "Bonds can be sold via a private placement, in which only a select group of investors or a single investor purchases the bonds. Bonds can also be sold in a public offering in which any member of the public may buy the bonds. Frequent bond issuers use a shelf registration, which is updated regularly and may be used for a range of future bond issuances.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:263,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "A frequent bond issuer that seeks flexibility to issue bonds opportunistically when market conditions are favorable would most likely use a:",
+    options: ['private placement.', 'reopening.', 'shelf offering.'],
+    correctAnswer: 'shelf offering.', // Index of correct option
+    back: "Frequent issuers of bonds have ready access to the bond market and often choose issuance timing on an opportunistic basis, when market conditions are most favorable. Frequent bond issuers use a shelf registration or a broad, all-encompassing offering circular that is updated regularly and may be used for a range of future bond issuances. A less common strategy is to increase the size of an existing bond with a price significantly different from par, which is referred to as the reopening of an existing bond. In a private placement, only a selected investor or group of investors may buy the bonds.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:264,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
+    type: 'multiple-choice', // flashcard or multiple-choice
+    front: "A fixed-income mutual fund that is required to invest in only investment-grade bonds would most likely invest in:",
+    options: ['BB+ rated bonds.', 'BBB- rated bonds.', 'B rated bonds.'],
+    correctAnswer: 'BBB- rated bonds.', // Index of correct option
+    back: "Both B and BB+ rated bonds are considered high-yield bonds. A BBB- rated bond is considered the lowest investment-grade bond.", // Index of correct option
+    correctAnswers: 0,
+    incorrectAnswers: 0
+  },
+
+   {
+    id:265,
+    categoryId: 'cfa-level1',
+    subcategoryId: '',
     type: '', // flashcard or multiple-choice
     front: " ",
     options: [' ', ' ', ' '],
